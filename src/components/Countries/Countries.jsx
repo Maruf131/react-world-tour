@@ -8,12 +8,13 @@ const Countries = () => {
   const [visitedCountries, setVisitedCountries] = useState([]);
   const [showFlag, setShowFlag] = useState([]);
 
+  // Show flag
   const showVisitedFlag = flag =>{
     const newFlags = [...showFlag, flag];
     setShowFlag(newFlags)
     
   }
-
+ // Visited country 
   const handleVisitedCountry = country =>{
     const newVisitedCountry =[...visitedCountries, country];
     setVisitedCountries(newVisitedCountry);
